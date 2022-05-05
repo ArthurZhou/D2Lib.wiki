@@ -2,4 +2,4 @@
 ***
 
 ## Catalog
-[Installations]()
+[Installations](https://github.com/ArthurZhou/D2Lib/wiki/Installations)
