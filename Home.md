@@ -1,7 +1,11 @@
 # Welcome to the D2Lib wiki!
-***
+
+We published a new license for NAT functions in 1.0.0-beta6 or later. Please get known of it [here](https://github.com/ArthurZhou/D2Lib/wiki/Bulit-in-NAT-LICENSE)
+
 Hi there! Thank you for choose this project!
 
 Before you download anything, you need to know that you only need to download .py file.All .md, .html, .css or .sh file are not required when running the programme!
 ## Catalog
 [Installations](https://github.com/ArthurZhou/D2Lib/wiki/Installations)
+
+[Style sheet and menu bar](https://github.com/ArthurZhou/D2Lib/wiki/Style-sheet-and-menu-bar)
