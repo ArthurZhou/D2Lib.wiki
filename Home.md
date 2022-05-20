@@ -9,3 +9,7 @@ Before you download anything, you need to know that you only need to download .p
 [Installations](https://github.com/ArthurZhou/D2Lib/wiki/Installations)
 
 [Style sheet and menu bar](https://github.com/ArthurZhou/D2Lib/wiki/Style-sheet-and-menu-bar)
+
+[About NAT](https://github.com/ArthurZhou/D2Lib/wiki/NAT)
+
+[How to get token](https://github.com/ArthurZhou/D2Lib/wiki/Get-token)
