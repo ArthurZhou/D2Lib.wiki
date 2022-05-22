@@ -18,5 +18,4 @@ On Linux, open Terminal.
 6. Fire your server up
 
 ***CAUTION: In some modern browsers like Chorme or FireFox, a warning will appear and tells you `Your connection is not private!`. This because the certificate you've generated haven't finished the third-party verified.
-
 Normally, you can click `Advance`->`Continue to this site` to keep going. But if sometimes your browser didn't show this option, please check out [How to force your system to trust your certificate](https://github.com/ArthurZhou/D2Lib/wiki/How-to-force-your-system-to-trust-your-certificate)***
