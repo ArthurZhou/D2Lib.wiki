@@ -13,3 +13,5 @@ Before you download anything, you need to know that you only need to download .p
 [About NAT](https://github.com/ArthurZhou/D2Lib/wiki/NAT)
 
 [How to get token](https://github.com/ArthurZhou/D2Lib/wiki/Get-token)
+
+[Generate server SSL Certificate for HTTPS connections](https://github.com/ArthurZhou/D2Lib/wiki/Generate-server-SSL-Certificate-for-HTTPS-connections)
