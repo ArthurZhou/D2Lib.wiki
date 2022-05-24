@@ -4,7 +4,7 @@ We published a new license for NAT functions in 1.0.0-beta6 or later. Please get
 
 Hi there! Thank you for choose this project!
 
-Before you download anything, you need to know that you only need to download .py file.All .md, .html, .css or .sh file are not required when running the programme!
+Before you download anything, you need to know that you only need to download .py file.All .md, .html, .css or .sh file are not required when running the program!
 ## Catalog
 [Installations](https://github.com/ArthurZhou/D2Lib/wiki/Installations)
 
@@ -15,3 +15,5 @@ Before you download anything, you need to know that you only need to download .p
 [How to get token](https://github.com/ArthurZhou/D2Lib/wiki/Get-token)
 
 [Generate server SSL Certificate for HTTPS connections](https://github.com/ArthurZhou/D2Lib/wiki/Generate-server-SSL-Certificate-for-HTTPS-connections)
+
+[Apply D2Lib templates in your html documentions](https://github.com/ArthurZhou/D2Lib/wiki/Apply-D2Lib-templates-in-your-html-documentions)
